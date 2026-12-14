@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum-Safe Agent Session Vault — Stellar Soroban v30</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="badge-row">
+        <span class="badge badge-purple">Stellar Hacks: Full Orbit</span>
+        <span class="badge badge-cyan">Protocol 30 "Bell"</span>
+        <span class="badge badge-green">Testnet Live</span>
+      </div>
+      <h1>Quantum-Safe Agent Session Vault</h1>
+      <p class="subtitle">
+        Hybrid Post-Quantum Cold Root (<strong>ML-DSA-65</strong>) + Policy-Bounded AI Agent Sessions (<strong>Ed25519</strong>) with On-Chain <strong>AutoRevoke Circuit Breaker</strong>.
+      </p>
+    </header>
+
+    <section class="grid-2">
+      <div class="card">
+        <div class="card-header">
+          <h2>Cold Root Level</h2>
+          <span class="pill pill-pq">Post-Quantum FIPS 204</span>
+        </div>
+        <div class="algo-name">ML-DSA-65</div>
+        <ul class="spec-list">
+          <li><span>Public Key</span><code>1,952 bytes</code></li>
+          <li><span>Signature</span><code>3,309 bytes</code></li>
+          <li><span>Host Verify</span><code>env.crypto().ml_dsa_65_verify</code></li>
+          <li><span>Authority</span><span>Create/Revoke Sessions, Freeze, Root Rotation</span></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Hot Agent Level</h2>
+          <span class="pill pill-ed">Bounded Session</span>
+        </div>
+        <div class="algo-name">Ed25519</div>
+        <ul class="spec-list">
+          <li><span>Public Key</span><code>32 bytes</code></li>
+          <li><span>Signature</span><code>64 bytes</code></li>
+          <li><span>Host Verify</span><code>env.crypto().ed25519_verify</code></li>
+          <li><span>Guardrails</span><span><code>max_per_tx</code>, <code>daily_limit</code>, <code>allowed_targets</code>, <code>AutoRevoke</code></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Live Testnet Contract State</h2>
+        <button id="refreshBtn" class="btn btn-secondary">Refresh State</button>
+      </div>
+      <div class="kv-grid">
+        <div class="kv">
+          <span class="kv-label">Deployed Contract ID</span>
+          <a id="contractLink" class="mono-link" href="https://stellar.expert/explorer/testnet/contract/CACODJ3WQF64BBYFLZY47NGWGYMD7ZELHHAL6V2PPANDZWKXNTQOYECY" target="_blank" rel="noopener">
+            CACODJ3WQF64BBYFLZY47NGWGYMD7ZELHHAL6V2PPANDZWKXNTQOYECY
+          </a>
+        </div>
+        <div class="kv">
+          <span class="kv-label">Vault XLM Balance</span>
+          <span id="xlmBalance" class="kv-value">Loading...</span>
+        </div>
+        <div class="kv">
+          <span class="kv-label">Root Nonce</span>
+          <span id="rootNonce" class="kv-value">Loading...</span>
+        </div>
+        <div class="kv">
+          <span class="kv-label">Vault Status</span>
+          <span id="vaultStatus" class="kv-value">Loading...</span>
+        </div>
+      </div>
+
+      <div class="session-lookup">
+        <input id="sessionPkInput" type="text" placeholder="Optional: 64-char hex Ed25519 session pubkey to inspect on-chain policy..." />
+        <button id="lookupSessionBtn" class="btn btn-secondary">Inspect Session</button>
+      </div>
+      <pre id="sessionOutput" class="session-box hidden"></pre>
+    </section>
+
+    <section class="card sim-card">
+      <div class="card-header">
+        <div>
+          <h2>Live Prompt-Injection Attack Simulation</h2>
+          <p class="card-desc">
+            Deploys a fresh Vault on Stellar Testnet, initializes ML-DSA-65 root, funds 10 XLM, creates a 2 XLM/tx agent session, executes 2 valid payments, then simulates a 3 XLM prompt-injection attack triggering on-chain <code>AutoRevoke</code>.
+          </p>
+        </div>
+        <button id="simulateBtn" class="btn btn-primary">Run Live Attack Simulation</button>
+      </div>
+
+      <div id="simContractBanner" class="sim-banner hidden"></div>
+      <div id="timeline" class="timeline">
+        <div class="empty-state">Click <strong>Run Live Attack Simulation</strong> to execute real Stellar Testnet transactions.</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

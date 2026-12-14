@@ -1,0 +1,481 @@
+{
+  "generators": {
+    "address": 5,
+    "nonce": 0,
+    "mux_id": 0
+  },
+  "auth": [
+    [],
+    [],
+    [
+      [
+        "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGO6V",
+        {
+          "function": {
+            "contract_fn": {
+              "contract_address": "CBUSYNQKASUYFWYC3M2GUEDMX4AIVWPALDBYJPNK6554BREHTGZ2IUNF",
+              "function_name": "set_admin",
+              "args": [
+                {
+                  "address": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFCT4"
+                }
+              ]
+            }
+          },
+          "sub_invocations": []
+        }
+      ]
+    ],
+    [
+      [
+        "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFCT4",
+        {
+          "function": {
+            "contract_fn": {
+              "contract_address": "CBUSYNQKASUYFWYC3M2GUEDMX4AIVWPALDBYJPNK6554BREHTGZ2IUNF",
+              "function_name": "mint",
+              "args": [
+                {
+                  "address": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2KM"
+                },
+                {
+                  "i128": "10000000"
+                }
+              ]
+            }
+          },
+          "sub_invocations": []
+        }
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "ledger": {
+    "protocol_version": 30,
+    "sequence_number": 100,
+    "timestamp": 0,
+    "network_id": "0000000000000000000000000000000000000000000000000000000000000000",
+    "base_reserve": 0,
+    "min_persistent_entry_ttl": 4096,
+    "min_temp_entry_ttl": 16,
+    "max_entry_ttl": 6312000,
+    "ledger_entries": [
+      {
+        "entry": {
+          "last_modified_ledger_seq": 0,
+          "data": {
+            "account": {
+              "account_id": "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGO6V",
+              "balance": "0",
+              "seq_num": "0",
+              "num_sub_entries": 0,
+              "inflation_dest": null,
+              "flags": 0,
+              "home_domain": "",
+              "thresholds": "01010101",
+              "signers": [],
+              "ext": "v0"
+            }
+          },
+          "ext": "v0"
+        },
+        "live_until": null
+      },
+      {
+        "entry": {
+          "last_modified_ledger_seq": 0,
+          "data": {
+            "contract_data": {
+              "ext": "v0",
+              "contract": "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGO6V",
+              "key": {
+                "ledger_key_nonce": {
+                  "nonce": "801925984706572462"
+                }
+              },
+              "durability": "temporary",
+              "val": "void"
+            }
+          },
+          "ext": "v0"
+        },
+        "live_until": 6312099
+      },
+      {
+        "entry": {
+          "last_modified_ledger_seq": 0,
+          "data": {
+            "contract_data": {
+              "ext": "v0",
+              "contract": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2KM",
+              "key": {
+                "vec": [
+                  {
+                    "symbol": "Session"
+                  },
+                  {
+                    "bytes": "ea4a6c63e29c520abef5507b132ec5f9954776aebebe7b92421eea691446d22c"
+                  }
+                ]
+              },
+              "durability": "persistent",
+              "val": {
+                "map": [
+                  {
+                    "key": {
+                      "symbol": "allowed_targets"
+                    },
+                    "val": {
+                      "vec": [
+                        {
+                          "address": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAITA4"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "daily_limit"
+                    },
+                    "val": {
+                      "i128": "2500"
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "expiry_ledger"
+                    },
+                    "val": {
+                      "u32": 1100
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "max_per_tx"
+                    },
+                    "val": {
+                      "i128": "1000"
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "max_tx_per_window"
+                    },
+                    "val": {
+                      "u32": 5
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "pubkey"
+                    },
+                    "val": {
+                      "bytes": "ea4a6c63e29c520abef5507b132ec5f9954776aebebe7b92421eea691446d22c"
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "revoked"
+                    },
+                    "val": {
+                      "bool": true
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "session_nonce"
+                    },
+                    "val": {
+                      "u64": "0"
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "spent_in_window"
+                    },
+                    "val": {
+                      "i128": "0"
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "tx_count_in_window"
+                    },
+                    "val": {
+                      "u32": 0
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "window_start_ledger"
+                    },
+                    "val": {
+                      "u32": 100
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "ext": "v0"
+        },
+        "live_until": 4195
+      },
+      {
+        "entry": {
+          "last_modified_ledger_seq": 0,
+          "data": {
+            "contract_data": {
+              "ext": "v0",
+              "contract": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2KM",
+              "key": "ledger_key_contract_instance",
+              "durability": "persistent",
+              "val": {
+                "contract_instance": {
+                  "executable": {
+                    "wasm": "a41146d7d116b29faf18d228425fa97194e16df1d4f3e5d4f51c58ca557fcc6d"
+                  },
+                  "storage": [
+                    {
+                      "key": {
+                        "vec": [
+                          {
+                            "symbol": "Frozen"
+                          }
+                        ]
+                      },
+                      "val": {
+                        "bool": false
+                      }
+                    },
+                    {
+                      "key": {
+                        "vec": [
+                          {
+                            "symbol": "RootNonce"
+                          }
+                        ]
+                      },
+                      "val": {
+                        "u64": "3"
+                      }
+                    },
+                    {
+                      "key": {
+                        "vec": [
+                          {
+                            "symbol": "RootPk"
+                          }
+                        ]
+                      },
+                      "val": {
+                        "bytes": "3e23d4ac69a22f7b441c90652402e754ac5d5d318ea56afcd8bf88a0dc76123296171564ce26614a60bcc287eed1406ce4e2a85d91268875de19c6082dc3261acabb26dfa7106da2e2a523d959b60e1b89939da77bd94eec5bbb61b59b5e13f645f4a0fb780e42581024ebbe5b92b3d452ee70ce0aa9198e054dca3907d8366565a227523a58cb68984c054a50cd986862039cce9ccc842c5a3b21552c85b38b72647e0c64351a02176f444f5683df62e2a4436290b6d9cafeb414c47129e4884f0846caeff5b579877d1a9d25dea2bd38e305efcb2656d18b405597327db2cbb609354a54aacb9828cbaedf8d816722d5836925bcf698d1a3f28c1b6608c39327c7e56805abf8041211943faefa53fb93e56853181c028373cbf3766bce1397f88d93db0a7d6020c9da9e8593b210f0ad718e88fdb778e02415bfcffaaba9248bf1c9ffa6e56323991c16c13354ab0c158ffbf6a6b71a597d4be645968bae9ae046f6eb4191fd973de1906b8f20b9cf094364eb87386cd040165ac6284d97731de7a4ad3e1ac0e062678f6f7d10ea2609aa0fbcdb8748a1c60dddc3692041248f63e3ed582af24e5635bc6d8b7767406fdeaa206a0b68e2ed85b63abe10168c6654f0e1838ae77b7a38dd9a17a2b8bee67a64bb7cfe4cb276d93c836e5f39c42ba5656dfbf1e3ea79cf0992dbe3a2c17e2cc481123e1d1f15f9c7c9e9f3f749b1e313d4f97b2f0a51eac1ec9a84933fd1d6da209bfb29635675a4e7184a4ddc5a3169ab73e3c5704fe6d340180023080d2ac9b9f015b8415a74236ba18dc1726a59e56376e7a5f8df98e260363f54c9a27f2c3c07227ad647d32b09982a5e22c4bed38d859f5d54d2b25b8c264b0bfb6a0c0366025c83db9e8bc66896669d756e685703c8cd99afeae1cfabb99d7f352e46136c9db24099692b4f5daa756416debee3caa5ba4822b9e5e14e62e57968896ffcf130c631a29bad588a8884516805724dda447e486e4b52bad2ed0e5dedfb31db457adac66376020e0e0bd2fd942039eab75ba6b5ab6d8e39faf56598ae124d2d6dbdb067bd86edae86ebe10f59079067bd9e9ac745ab0d6b7ba72a3a43bc2754ef732b3c230e606ff76a2ef4164edfd51b5945390d097fcd54b2176aac67b5be92437196efbd7b05e614b4ce1c321af64c57f5345dd3746ced357a6b0618c8f95810b68d2c8ae9ea95720af880e088f4cf6f50fb4d915bd48dc94d2a2f5597b26cfc1359eb338674c3b16e85eb3a04297252fc2091098c8c2ed96ba261723adc4ed696f2150cee1a20db13fdf03c645830724d8e221cd14566f6efb8c64b710f91b4a03977255f936a7647a9ee645dfac9c0ae37327a8adabdf9836ccfb36665753677102b57ea2ae36731a3727e41c078a1d2c2fd9467d7ed92a62d70ab1660b0c8f07c8a8c9699725fb3d3ae05ec911e389ba200755ce7216f2cb781abf7ee92afabf4ef68774bfc57aad9edb754fc41e37285f52e05e63660fb2a36c5657a0c3bb5b6c5a9385e08bf94f9f52e84e704287870e4fce275ead0706c2a7651148157a85a2753933eceecc2934f64a5893821653deca27040f0623d7600ce8318196deae6c9fe5449d4975c96242c263ebc755794553c7a04cb06a038766d937119226220fdd91c5e0447d2f51f6a56e8c171661c68bf7ae00cdd24774420bc247924889267f44d8de0728f91ae73e3ffc523b4387821b7371359e7c36d89d109c9d1914115d2148219c769949bd525aaa015f85e5333130865de713794a3bf1d6a9e4db1cfc9b10289909a554c7d87237b4c965fa521cd0217b1acd13b19dc9970d767870726a47ef3eca5586fdddb377c38c379161a1bd4b7b74d210718e2c3373ccc33cba3f1c46cbd2428b320e52fa734ade2616d17bddc7015466e35f415f96b67ac3f15137c4a78aa8006775a3bb83a0343b0bcd8f8ae5853f6a8df312f564e8cdb0ef479f819c508c7ffd6fdefca65b158e45fd4855fd8d81193819e9282c7e74def027817f9444108c151e9ef04e3e9445459393d77a5f21afdf43a54d35ea6fd862666dcc0f709cf634504d1ccf8ecfaf48a1d71e96dc5596d0c19c6be654a4ff3a05e30f4e90d5291128399b914bb386e98e8d8a81434d495848ec119fbd1b0965ed1cebf12d0ed21ff11e274c674a132d82c7c7f1ff5d099ac7e98617f77467bf3ae9c1cc8756959b8ef16a499b476577dd2f78dc24c7574a1f801a793c1ea538bf218fd02c355032e873c543e784dffa109cd072228dadbb66e07814a712163df15d8555b814ca2a4dcffb2c509d5fe47475f2aec4ac565c3eb725b5f45f893464640d3ff61462511a220d2c84e172f8da61d414626685270ed8ee846356d1e26dd08016fbb08d9cdb38d2e63983cfce1ce42b1663f8b4ed755f77a2977397201a7e58ee14bfbbeba14002fe262e94c0cf455311f06d360cc8bf38566995609e4236ad453b4865712aab24236a2a2e360f41e8eee65a6e35b6bc53bd7b7ae28ef635a3fba8aed73fdeac0b971adc1aca9deeb5370b8cf9401adfeabc4cbcb66b364659f406964438410e6759ad3705ea3a43200e4ec6c5794170b047951261481978ac037993a3fd5e148acb59c3fd5b2000456372d969eb94da72df63e402425a5edc83252acb20df072358d76ab18a3b61508a04b5d68bd87ff7c5e292c8c11a47172adf28bb5714659f5b5eb66024c9e6a9ed3aed6c2f4aa468f5eb64d6ee797179dcacf10b5"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "ext": "v0"
+        },
+        "live_until": 4195
+      },
+      {
+        "entry": {
+          "last_modified_ledger_seq": 0,
+          "data": {
+            "contract_data": {
+              "ext": "v0",
+              "contract": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFCT4",
+              "key": {
+                "ledger_key_nonce": {
+                  "nonce": "5541220902715666415"
+                }
+              },
+              "durability": "temporary",
+              "val": "void"
+            }
+          },
+          "ext": "v0"
+        },
+        "live_until": 6312099
+      },
+      {
+        "entry": {
+          "last_modified_ledger_seq": 0,
+          "data": {
+            "contract_data": {
+              "ext": "v0",
+              "contract": "CBUSYNQKASUYFWYC3M2GUEDMX4AIVWPALDBYJPNK6554BREHTGZ2IUNF",
+              "key": {
+                "vec": [
+                  {
+                    "symbol": "Balance"
+                  },
+                  {
+                    "address": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2KM"
+                  }
+                ]
+              },
+              "durability": "persistent",
+              "val": {
+                "map": [
+                  {
+                    "key": {
+                      "symbol": "amount"
+                    },
+                    "val": {
+                      "i128": "10000000"
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "authorized"
+                    },
+                    "val": {
+                      "bool": true
+                    }
+                  },
+                  {
+                    "key": {
+                      "symbol": "clawback"
+                    },
+                    "val": {
+                      "bool": false
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "ext": "v0"
+        },
+        "live_until": 518500
+      },
+      {
+        "entry": {
+          "last_modified_ledger_seq": 0,
+          "data": {
+            "contract_data": {
+              "ext": "v0",
+              "contract": "CBUSYNQKASUYFWYC3M2GUEDMX4AIVWPALDBYJPNK6554BREHTGZ2IUNF",
+              "key": "ledger_key_contract_instance",
+              "durability": "persistent",
+              "val": {
+                "contract_instance": {
+                  "executable": "stellar_asset",
+                  "storage": [
+                    {
+                      "key": {
+                        "symbol": "METADATA"
+                      },
+                      "val": {
+                        "map": [
+                          {
+                            "key": {
+                              "symbol": "decimal"
+                            },
+                            "val": {
+                              "u32": 7
+                            }
+                          },
+                          {
+                            "key": {
+                              "symbol": "name"
+                            },
+                            "val": {
+                              "string": "aaa:GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGO6V"
+                            }
+                          },
+                          {
+                            "key": {
+                              "symbol": "symbol"
+                            },
+                            "val": {
+                              "string": "aaa"
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": {
+                        "vec": [
+                          {
+                            "symbol": "Admin"
+                          }
+                        ]
+                      },
+                      "val": {
+                        "address": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFCT4"
+                      }
+                    },
+                    {
+                      "key": {
+                        "vec": [
+                          {
+                            "symbol": "AssetInfo"
+                          }
+                        ]
+                      },
+                      "val": {
+                        "vec": [
+                          {
+                            "symbol": "AlphaNum4"
+                          },
+                          {
+                            "map": [
+                              {
+                                "key": {
+                                  "symbol": "asset_code"
+                                },
+                                "val": {
+                                  "string": "aaa\\0"
+                                }
+                              },
+                              {
+                                "key": {
+                                  "symbol": "issuer"
+                                },
+                                "val": {
+                                  "bytes": "0000000000000000000000000000000000000000000000000000000000000003"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "ext": "v0"
+        },
+        "live_until": 121060
+      },
+      {
+        "entry": {
+          "last_modified_ledger_seq": 0,
+          "data": {
+            "contract_code": {
+              "ext": "v0",
+              "hash": "a41146d7d116b29faf18d228425fa97194e16df1d4f3e5d4f51c58ca557fcc6d",
+              "code": "746573745f636f6e74726163745f666f725f636f6e74726163745f69645f4341414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414144324b4d"
+            }
+          },
+          "ext": "v0"
+        },
+        "live_until": 4195
+      }
+    ]
+  },
+  "events": []
+}

@@ -1,0 +1,11 @@
+target/
+demo/node_modules/
+demo/dist/
+web/node_modules/
+web/dist/
+.stellar/
+*.log
+.env
+*.pem
+*.key
+
